@@ -1,0 +1,11 @@
+# mysql db
+mysql-data
+
+# apache-airflow
+logs
+config
+plugins
+
+# py
+venv
+__pycache__
